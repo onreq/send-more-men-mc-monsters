@@ -1,12 +1,24 @@
 # MC怪物 · SEND MORE MEN
 
-在单机自定义战斗中加入 22 种怪物。用监守者守住前排，让唤魔者召出恼鬼，或让幻翼带着苦力怕飞越障碍。骷髅骑士能边退边射，双人骆驼骑兵能在冲锋时放箭。
+本模组为《SEND MORE MEN》增加了来自《我的世界》的奇幻方块怪物。现在，它们把危机带到了另一个世界！
+
+增加了僵尸、骷髅、蜘蛛、苦力怕、末影人等 22 种怪物。  
+还有来自下界的恶魂和凋零骷髅、来自深暗之域的监守者，以及骷髅骑士和双人骆驼骑兵！
+
+末影人可以带着苦力怕一起瞬移，幻翼也能把苦力怕空运到敌军头顶！
 
 **测试环境**　Windows · Steam 版 SEND MORE MEN 1.11.3 · 单机自定义战斗
 
 **游戏已更新到 1.11.3？** 请下载 [MC怪物 v1.5.3](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.3/MC-Monsters-v1.5.3.zip)，退出游戏，解压后运行「安装或还原.cmd」并按 1。已订阅的[工坊编队](https://steamcommunity.com/sharedfiles/filedetails/?id=3854913615)可以继续使用，无需重新订阅。
 
 **For SEND MORE MEN 1.11.3**, download [MC Monsters v1.5.3](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.3/MC-Monsters-v1.5.3.zip). Close the game, extract the ZIP and run `安装或还原.cmd`. Press 1 to install or update. Keep your existing Workshop subscription.
+
+The blocky monsters of Minecraft have found their way into SEND MORE MEN. Now another world is in trouble!
+
+This mod adds 22 mobs, including Zombies, Skeletons, Spiders, Creepers and Endermen.
+Ghasts and Wither Skeletons arrive from the Nether, along with the Warden from the Deep Dark, Skeleton Horsemen and camel cavalry with two riders!
+
+Endermen can teleport with a Creeper in their arms, and Phantoms can drop one right into the enemy ranks!
 
 ![MC怪物的 22 种兵种](roster.png)
 
