@@ -11,13 +11,14 @@
 
 ## 下载安装
 
-Windows · Steam · 单机自定义战斗。Steam **1.11.7** 对应 **v1.5.8**。
+Windows · Steam · 单机自定义战斗。Steam **1.11.8** 对应 **v1.5.9**。
 
-v1.5.8 的安装菜单和报错提示现在都有中英文了。玩法和工坊编队不变。已在 Steam 1.11.7 上装好 v1.5.7 的玩家无需重装或重新订阅。
+游戏更新后，请退出游戏，用新版安装器按 **1** 重新安装。22 种怪物的技能和编队不变，已订阅的工坊编队可以继续用。
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.11.7** | [MC-Monsters-v1.5.8.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.8/MC-Monsters-v1.5.8.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.8/MC-Monsters-v1.5.8.zip.sha256) |
+| **1.11.8** | [MC-Monsters-v1.5.9.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.9/MC-Monsters-v1.5.9.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.9/MC-Monsters-v1.5.9.zip.sha256) |
+| 1.11.7 | [MC-Monsters-v1.5.8.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.8/MC-Monsters-v1.5.8.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.8/MC-Monsters-v1.5.8.zip.sha256) |
 | 1.11.5 | [MC-Monsters-v1.5.6.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.6/MC-Monsters-v1.5.6.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.6/MC-Monsters-v1.5.6.zip.sha256) |
 | 1.11.4 | [MC-Monsters-v1.5.5.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.5/MC-Monsters-v1.5.5.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.5/MC-Monsters-v1.5.5.zip.sha256) |
 | 1.11.3 | [MC-Monsters-v1.5.3.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.3/MC-Monsters-v1.5.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.3/MC-Monsters-v1.5.3.zip.sha256) |
@@ -41,12 +42,12 @@ The blocky monsters of Minecraft have found their way into SEND MORE MEN. Comman
 
 **English and Simplified Chinese** · The game shows mob names, abilities and battle results in English or Simplified Chinese, following your language setting.
 
-The v1.5.8 installer now shows menus and error messages in both languages. Gameplay and the Workshop preset are unchanged. If you already use v1.5.7 on Steam 1.11.7, you can keep playing without reinstalling or resubscribing.
+**v1.5.9 supports Steam 1.11.8.** After updating the game, close it and run the new installer once with option **1**. All 22 units retain their abilities. Your Workshop subscription still works.
 
 **Windows · Single-player Custom Battle**
 
 1. Close the game and install [Node.js 22 or later](https://nodejs.org/en/download).
-2. Use the [download table](#下载安装) above. For Steam **1.11.7**, download **MC-Monsters-v1.5.8.zip**. Extract the whole ZIP.
+2. Use the [download table](#下载安装) above. For Steam **1.11.8**, download **MC-Monsters-v1.5.9.zip**. Extract the whole ZIP.
 3. Open `MC-Monsters`, run `Install-or-Restore.cmd` and press **1** to install or update. Older ZIPs use `MC怪物` and `安装或还原.cmd`. To uninstall, close the game and run the same installer with option **2**.
 4. Open **Custom Battle → Change Army → Fantasy & Horror → MC MONSTERS**. The optional [Workshop subscription](https://steamcommunity.com/sharedfiles/filedetails/?id=3854913615) adds the formation only.
 
