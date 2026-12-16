@@ -9,11 +9,12 @@
 
 ## 下载安装
 
-Windows · Steam · 单机自定义战斗。先看游戏版本，再下载对应的 ZIP。**1.11.5 和 1.11.4 使用不同的安装包。**
+Windows · Steam · 单机自定义战斗。先看游戏版本，再下载对应的 ZIP。游戏更新到 **1.11.7** 后，请安装 **v1.5.7**。
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.11.5** | [MC-Monsters-v1.5.6.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.6/MC-Monsters-v1.5.6.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.6/MC-Monsters-v1.5.6.zip.sha256) |
+| **1.11.7** | [MC-Monsters-v1.5.7.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.7/MC-Monsters-v1.5.7.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.7/MC-Monsters-v1.5.7.zip.sha256) |
+| 1.11.5 | [MC-Monsters-v1.5.6.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.6/MC-Monsters-v1.5.6.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.6/MC-Monsters-v1.5.6.zip.sha256) |
 | 1.11.4 | [MC-Monsters-v1.5.5.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.5/MC-Monsters-v1.5.5.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.5/MC-Monsters-v1.5.5.zip.sha256) |
 | 1.11.3 | [MC-Monsters-v1.5.3.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.3/MC-Monsters-v1.5.3.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.3/MC-Monsters-v1.5.3.zip.sha256) |
 | 1.11.0 | [v1.5.2 发行页](https://github.com/onreq/send-more-men-mc-monsters/releases/tag/v1.5.2) → Assets → `MC-Monsters-v1.5.2.zip` | — |
@@ -28,15 +29,15 @@ Windows · Steam · 单机自定义战斗。先看游戏版本，再下载对应
 
 ## 这次更新
 
-从 v1.5.3 更新过来的玩家，可以带一队怪物去攻城试试。近战怪物会绕开障碍，骷髅会优先找能射中的敌人。幻翼、恼鬼、恶魂和末影人也能盯上城墙上的守军了。v1.5.5 和 v1.5.6 都包含这些修复。
+v1.5.7 适配 Steam 1.11.7，保留了之前的攻城修复。近战怪物会绕开障碍，骷髅会优先找能射中的敌人。幻翼、恼鬼、恶魂和末影人也能盯上城墙上的守军。
 
 ## English
 
 The blocky monsters of Minecraft have found their way into SEND MORE MEN. Command 22 mobs, from Zombies and Skeletons to the Warden and camel cavalry. Endermen can teleport with a Creeper in their arms, and Phantoms can drop one right into enemy ranks!
 
-**Windows · Single-player Custom Battle**. Use the [download table](#下载安装) above. Steam **1.11.5** needs **v1.5.6**. Steam **1.11.4** needs **v1.5.5**. Close the game, install Node.js 22 or later, extract the entire ZIP and run `安装或还原.cmd`. Press **1** to install or update. Open **Custom Battle → Change Army → Fantasy & Horror → MC MONSTERS**. Keep your existing Workshop subscription.
+**Windows · Single-player Custom Battle**. Use the [download table](#下载安装) above. For Steam **1.11.7**, download **v1.5.7**. Close the game, install Node.js 22 or later, extract the entire ZIP and run `安装或还原.cmd`. Press **1** to install or update. Open **Custom Battle → Change Army → Fantasy & Horror → MC MONSTERS**. Keep your existing Workshop subscription.
 
-Both builds include the terrain fixes. Ground units can detour around obstacles. Archers switch targets when a wall blocks their shot. Flying mobs and Endermen can pursue defenders on ramparts.
+This version keeps the siege fixes. Ground units can detour around obstacles. Archers switch targets when a wall blocks their shot. Flying mobs and Endermen can pursue defenders on ramparts.
 
 ![MC怪物的 22 种兵种](roster.png)
 
