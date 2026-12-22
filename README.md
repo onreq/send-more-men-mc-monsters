@@ -11,13 +11,14 @@
 
 ## 下载安装
 
-Windows · Steam · 单机自定义战斗。Steam **1.12.3** 对应 **v1.5.13**。骷髅马和骆驼的步态已适配新版坐骑动画。原编队的 22 种怪物、82 个单位都能照常上场。
+Windows · Steam · 单机自定义战斗。Steam **1.12.4** 对应 **v1.5.14**。开启「有限弹药」后，骷髅骑士和骆驼背上的焦骸各带 24 支箭。箭射完了，前座的尸壳还能继续挺矛冲锋。关闭这条规则，骑射照旧。
 
 游戏更新后，请退出游戏，用新版安装器按 **1** 重新安装。22 种怪物的技能和编队不变，已订阅的工坊编队可以继续用。
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.12.3** | [MC-Monsters-v1.5.13.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.13/MC-Monsters-v1.5.13.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.13/MC-Monsters-v1.5.13.zip.sha256) |
+| **1.12.4** | [MC-Monsters-v1.5.14.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.14/MC-Monsters-v1.5.14.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.14/MC-Monsters-v1.5.14.zip.sha256) |
+| 1.12.3 | [MC-Monsters-v1.5.13.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.13/MC-Monsters-v1.5.13.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.13/MC-Monsters-v1.5.13.zip.sha256) |
 | 1.12.1 | [MC-Monsters-v1.5.12.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.12/MC-Monsters-v1.5.12.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.12/MC-Monsters-v1.5.12.zip.sha256) |
 | 1.12.0 | [MC-Monsters-v1.5.11.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.11/MC-Monsters-v1.5.11.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.11/MC-Monsters-v1.5.11.zip.sha256) |
 | 1.11.11 | [MC-Monsters-v1.5.10.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.10/MC-Monsters-v1.5.10.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.10/MC-Monsters-v1.5.10.zip.sha256) |
@@ -46,12 +47,12 @@ The blocky monsters of Minecraft have found their way into SEND MORE MEN. Comman
 
 **English and Simplified Chinese** · The game shows mob names, abilities and battle results in English or Simplified Chinese, following your language setting.
 
-**v1.5.13 supports Steam 1.12.3.** After updating the game, close it and run the new installer once with option **1**. Skeleton horses and camels keep pace with the updated mount animations. The existing army still loads with 82 units across all 22 types. Your Workshop subscription still works.
+**v1.5.14 supports Steam 1.12.4.** After updating the game, close it and run the new installer once with option **1**. With Limited Ammo on, each Skeleton Rider and each Parched riding a camel carries 24 arrows. Once the quiver is empty, the Husk up front can still charge with its lance. Leave the rule off for unlimited arrows. Your Workshop subscription still works.
 
 **Windows · Single-player Custom Battle**
 
 1. Close the game and install [Node.js 22 or later](https://nodejs.org/en/download).
-2. Use the [download table](#下载安装) above. For Steam **1.12.3**, download **MC-Monsters-v1.5.13.zip**. Extract the whole ZIP.
+2. Use the [download table](#下载安装) above. For Steam **1.12.4**, download **MC-Monsters-v1.5.14.zip**. Extract the whole ZIP.
 3. Open `MC-Monsters`, run `Install-or-Restore.cmd` and press **1** to install or update. Older ZIPs use `MC怪物` and `安装或还原.cmd`. To uninstall, close the game and run the same installer with option **2**.
 4. Open **Custom Battle → Change Army → Fantasy & Horror → MC MONSTERS**. The optional [Workshop subscription](https://steamcommunity.com/sharedfiles/filedetails/?id=3854913615) adds the formation only.
 
