@@ -11,13 +11,13 @@
 
 ## 下载安装
 
-Windows · Steam · 单机自定义战斗。Steam **1.12.5** 对应 **v1.5.15**。开启「有限弹药」后，骷髅骑士和骆驼背上的焦骸各带 24 支箭。箭射完了，前座的尸壳还能继续挺矛冲锋。关闭这条规则，骑射照旧。
+Windows · Steam · 单机自定义战斗。Steam **1.12.6** 对应 **v1.5.16**。援军系统会把飞行怪物和运输中的苦力怕计入在场人数。幻翼或末影人和苦力怕同批抵达时，可以直接配对运输。开启「有限弹药」后，骷髅骑士和骆驼背上的焦骸各带 24 支箭。箭射完了，前座的尸壳还能继续挺矛冲锋。关闭这条规则，骑射照旧。
 
 游戏更新后，请退出游戏，用新版安装器按 **1** 重新安装。22 种怪物的技能和编队不变，已订阅的工坊编队可以继续用。
 
 | Steam 游戏版本 / Game version | 下载 / Download | 校验 / Checksum |
 | --- | --- | --- |
-| **1.12.5** | [MC-Monsters-v1.5.15.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.15/MC-Monsters-v1.5.15.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.15/MC-Monsters-v1.5.15.zip.sha256) |
+| **1.12.6** | [MC-Monsters-v1.5.16.zip](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.16/MC-Monsters-v1.5.16.zip) | [SHA-256](https://github.com/onreq/send-more-men-mc-monsters/raw/main/downloads/v1.5.16/MC-Monsters-v1.5.16.zip.sha256) |
 
 1. 完全退出游戏，安装 [Node.js 22 或更高版本](https://nodejs.org/zh-cn/download)。
 2. 完整解压上表中的安装包，打开 `MC-Monsters` 文件夹，保留 `src` 和 `tools`。请勿用 GitHub 自动生成的 Source code 或 Download ZIP 安装。
@@ -36,12 +36,12 @@ The blocky monsters of Minecraft have found their way into SEND MORE MEN. Comman
 
 **English and Simplified Chinese** · The game shows mob names, abilities and battle results in English or Simplified Chinese, following your language setting.
 
-**v1.5.15 supports Steam 1.12.5.** After updating the game, close it and run the new installer once with option **1**. With Limited Ammo on, each Skeleton Rider and each Parched riding a camel carries 24 arrows. Once the quiver is empty, the Husk up front can still charge with its lance. Leave the rule off for unlimited arrows. Your Workshop subscription still works.
+**v1.5.16 supports Steam 1.12.6.** Flying monsters and carried Creepers count toward the field limit. A Phantom or Enderman arriving in the same group as a Creeper can pick it up. After updating the game, close it and run the new installer once with option **1**. With Limited Ammo on, each Skeleton Rider and each Parched riding a camel carries 24 arrows. Once the quiver is empty, the Husk up front can still charge with its lance. Leave the rule off for unlimited arrows. Your Workshop subscription still works.
 
 **Windows · Single-player Custom Battle**
 
 1. Close the game and install [Node.js 22 or later](https://nodejs.org/en/download).
-2. Use the [download table](#下载安装) above. For Steam **1.12.5**, download **MC-Monsters-v1.5.15.zip**. Extract the whole ZIP.
+2. Use the [download table](#下载安装) above. For Steam **1.12.6**, download **MC-Monsters-v1.5.16.zip**. Extract the whole ZIP.
 3. Open `MC-Monsters`, run `Install-or-Restore.cmd` and press **1** to install or update. Older ZIPs use `MC怪物` and `安装或还原.cmd`. To uninstall, close the game and run the same installer with option **2**.
 4. Open **Custom Battle → Change Army → Fantasy & Horror → MC MONSTERS**. The optional [Workshop subscription](https://steamcommunity.com/sharedfiles/filedetails/?id=3854913615) adds the formation only.
 
